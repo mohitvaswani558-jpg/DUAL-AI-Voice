@@ -2,3 +2,6 @@ streamlit>=1.25.0
 SpeechRecognition>=3.8.1
 gTTS>=2.4.7
 google-generativeai==0.8.5
+groq
+python-dotenv
+streamlit-mic-recorder
